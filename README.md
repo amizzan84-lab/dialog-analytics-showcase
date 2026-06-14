@@ -13,6 +13,18 @@ React demo backed exclusively by synthetic data.
 
 ## Product Preview
 
+<p align="center">
+  <img
+    src="screenshots/analytics-overview.png"
+    alt="Dialog Experience customer analytics overview"
+    width="100%"
+  >
+</p>
+
+<p align="center">
+  <strong>One operational view for traffic, active experiences, peak hours, and emerging signals.</strong>
+</p>
+
 The dashboard helps operators understand:
 
 - conversation volume and growth;
@@ -24,6 +36,38 @@ The dashboard helps operators understand:
 
 Run the included demo to explore 7, 30, and 90-day views and export a synthetic
 JSON snapshot.
+
+## Explore The Experience
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img
+        src="screenshots/analytics-heatmap.png"
+        alt="Engagement heatmap, topic signals, and usage distribution"
+      >
+    </td>
+    <td width="50%" align="center">
+      <img
+        src="screenshots/conversation-explorer.png"
+        alt="Conversation explorer with period, installation, and character filters"
+      >
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Behavior and engagement patterns</strong><br>
+      Heatmaps, recurring themes, distribution, and peak moments.
+    </td>
+    <td align="center">
+      <strong>Conversation exploration</strong><br>
+      Search, scoped filters, custom periods, and controlled exports.
+    </td>
+  </tr>
+</table>
+
+The interface captures illustrate the product experience without exposing
+customer identities, credentials, endpoints, or infrastructure configuration.
 
 ## Why Analytics Matters
 
@@ -88,8 +132,8 @@ npm run dev
 | Frontend | React, TypeScript, Vite |
 | Interface | Responsive CSS, accessible native controls |
 | Visualization | SVG, CSS gradients, semantic HTML |
-| Production context | Python, FastAPI, PostgreSQL, Supabase |
-| Delivery context | Docker, reverse proxy, GitHub Actions |
+| Platform context | Python, FastAPI, PostgreSQL |
+| Delivery context | Containerized services and automated delivery |
 
 ## Privacy And Security
 
